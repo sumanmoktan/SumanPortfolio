@@ -1,0 +1,38 @@
+[
+    {
+        "id": "1",
+        "img": "/project-1.webp",
+        "title":"Logo design",
+        "desc":"Lorem ispsum dolor sit amet, consectetur adipiscing elit, Nullam volutpat"
+    },
+    {
+        "id": "2",
+        "img": "/project-2.webp",
+        "title":"Web development",
+        "desc":"Lorem ispsum dolor sit amet, consectetur adipiscing elit, Nullam volutpat"
+    },
+     {
+        "id": "3",
+        "img": "/project-3.webp",
+        "title":"Logo design",
+        "desc":"Lorem ispsum dolor sit amet, consectetur adipiscing elit, Nullam volutpat"
+    },
+     {
+        "id": "4",
+        "img": "/project-4.webp",
+        "title":"Logo design",
+        "desc":"Lorem ispsum dolor sit amet, consectetur adipiscing elit, Nullam volutpat"
+    },
+     {
+        "id": "5",
+        "img": "/project-5.webp",
+        "title":"Logo design",
+        "desc":"Lorem ispsum dolor sit amet, consectetur adipiscing elit, Nullam volutpat"
+    },
+    {
+        "id": "6",
+        "img": "/project-6.webp",
+        "title":"Logo design",
+        "desc":"Lorem ispsum dolor sit amet, consectetur adipiscing elit, Nullam volutpat"
+    }
+]

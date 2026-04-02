@@ -1,0 +1,68 @@
+[
+    {
+        "id":"1",
+        "title":"10 Easy way to be Environmentally Conscious",
+        "pere":"Take small but impactful",
+        "subtag":"Development",
+        "tags": [
+            "Travel",
+            "Lifestyle"
+        ],
+        "time":"7 min read",
+        "image":"/Recent-Posts1.webp",
+        "secondImage":"/mini-Recent-posts1.webp"
+    },
+    {
+        "id":"2",
+        "title":"10 Easy way to be Environmentally Conscious",
+        "pere":"Take small but impactful",
+        "subtag":"Development",
+        "tags": [
+            "Travel",
+            "Lifestyle"
+        ],
+        "time":"7 min read",
+        "image":"/Recent-Posts2.webp",
+        "secondImage":"/mini-Recent-posts2.webp"
+    },
+     {
+        "id":"3",
+        "title":"10 Easy way to be Environmentally Conscious",
+        "pere":"Take small but impactful",
+        "subtag":"Development",
+        "tags": [
+            "Travel",
+            "Lifestyle"
+        ],
+        "time":"7 min read",
+        "image":"/Recent-Posts3.webp",
+        "secondImage":"/mini-Recent-posts3.webp"
+    },
+    {
+        "id":"4",
+        "title":"10 Easy way to be Environmentally Conscious",
+        "pere":"Take small but impactful",
+        "subtag":"Development",
+        "tags": [
+            "Travel",
+            "Lifestyle"
+        ],
+        "time":"7 min read",
+        "image":"/Recent-Posts4.webp",
+        "secondImage":"/mini-Recent-posts4.webp"
+    },
+     {
+        "id":"5",
+        "title":"10 Easy way to be Environmentally Conscious",
+        "pere":"Take small but impactful",
+        "subtag":"Development",
+        "tags": [
+            "Travel",
+            "Lifestyle"
+        ],
+        "time":"7 min read",
+        "image":"/Recent-Posts5.webp",
+        "secondImage":"/mini-Recent-posts5.webp"
+    }
+
+]

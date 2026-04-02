@@ -1,0 +1,72 @@
+[
+    {
+        "id":"1",
+        "title":"Are you ready to go home after the sunset view?",
+        "tag":"#lifestyle",
+        "time":"5 mins read",
+        "name":"Suman Tamang",
+        "date":"21 August",
+        "image":"/highly-rated-articles1.webp",
+        "author":"/author1.webp"
+    },
+    {
+        "id":"2",
+        "title":"Are you ready to go home after the sunset view?",
+        "tag":"#lifestyle",
+        "time":"5 mins read",
+        "name":"Suman Tamang",
+        "date":"21 August",
+        "image":"/highly-rated-articles2.webp",
+        "author":"/author5.webp"
+    },
+     {
+        "id":"3",
+        "title":"Are you ready to go home after the sunset view?",
+        "tag":"#lifestyle",
+        "time":"5 mins read",
+        "name":"Suman Tamang",
+        "date":"21 August",
+        "image":"/highly-rated-articles3.webp",
+        "author":"/author5.webp"
+    },
+     {
+        "id":"4",
+        "title":"Are you ready to go home after the sunset view?",
+        "tag":"#lifestyle",
+        "time":"5 mins read",
+        "name":"Suman Tamang",
+        "date":"21 August",
+        "image":"/highly-rated-articles4.webp",
+        "author":"/author5.webp"
+    },
+     {
+        "id":"5",
+        "title":"Are you ready to go home after the sunset view?",
+        "tag":"#lifestyle",
+        "time":"5 mins read",
+        "name":"Suman Tamang",
+        "date":"21 August",
+        "image":"/highly-rated-articles5.webp",
+        "author":"/author5.webp"
+    },
+     {
+        "id":"6",
+        "title":"Are you ready to go home after the sunset view?",
+        "tag":"#lifestyle",
+        "time":"5 mins read",
+        "name":"Suman Tamang",
+        "date":"21 August",
+        "image":"/highly-rated-articles6.webp",
+        "author":"/author5.webp"
+    },
+     {
+        "id":"7",
+        "title":"Are you ready to go home after the sunset view?",
+        "tag":"#lifestyle",
+        "time":"5 mins read",
+        "name":"Suman Tamang",
+        "date":"21 August",
+        "image":"/highly-rated-articles7.webp",
+        "author":"/author5.webp"
+    }
+]
